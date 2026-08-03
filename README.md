@@ -33,7 +33,7 @@ The dataset contains over **100,000 ride booking records** with information incl
 
 ## Database
 
-- Microsoft SQL Server 2022
+- MYSQL
 
 ## Data Visualization
 
