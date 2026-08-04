@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyzes **100,000+ Ola ride booking records** using **Microsoft SQL Server** and **Microsoft Power BI** to uncover valuable business insights related to booking performance, revenue, cancellations, customer behavior, and operational efficiency.
+This project analyzes **100,000+ Ola ride booking records** using **MySQL** and **Microsoft Power BI** to uncover valuable business insights related to booking performance, revenue, cancellations, customer behavior, and operational efficiency.
 
 The objective of this project is to demonstrate practical SQL querying, KPI analysis, and dashboard development skills commonly required for Data Analyst roles.
 
